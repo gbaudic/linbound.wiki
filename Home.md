@@ -13,5 +13,17 @@ Here you will find some ideas I am planning to implement in the software, as wel
 * [[Mobile]] description
 * [[Libraries]] to use.
 * How to [[install]]
-* I want to help! What can I do?
+
+## TODO
+
+What has to be done for the moment is:
+
+* continue coding efforts on the client software
+* write the server code
+* write more docs (such as this wiki), which is also likely to ease coding efforts
+* produce some music for the game. The original gunbound sounds can be downloaded free of charge from the official website and can be used after conversion to ogg, but some original music could be greater :)
+* produce some sounds for the mobiles (when they move, shoot...)
+* produce graphics. The game needs maps (foreground and background layers), mobiles, weapons for the mobiles, items for the players, as well as a good looking GUI.
+* translate the game to other languages than English.
+
 
