@@ -12,7 +12,7 @@ Here you will find some ideas I am planning to implement in the software, as wel
 * Planned [[game]] modes
 * [[Mobile]] description
 * [[Libraries]] to use.
-* How to [[install]]
+* How to [[install|Installation]]
 
 ## TODO
 
