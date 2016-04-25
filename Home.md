@@ -8,7 +8,7 @@ Here you will find some ideas I am planning to implement in the software, as wel
 
 ## Categories
 
-* Ideas for the [[protocol]] messages can be found here.
+* Ideas for the [[protocol|Network]] messages can be found here.
 * Planned [[game|Game]] modes
 * [[Mobile|Mobiles]] description
 * [[Libraries]] to use.
