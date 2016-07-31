@@ -19,6 +19,6 @@ A mobile can have five states, with each being a line in the image file:
 
 Just like in the original game, mobiles will be split into three categories: Animal, Vegetal or Mineral.
 
-* Animal mobiles: Unicorn, Duck, Dolphin, Goat, Worm, Sheep,
-* Vegetal mobiles: Tree, Teapot,
-* Mineral mobiles: Rock,
+* Animal mobiles: Unicorn, Duck, Dolphin, Goat, Worm, Sheep, Pig, 
+* Vegetal mobiles: Tree, Teapot, Rose, Cabbage, 
+* Mineral mobiles: Rock, Resistor, Tank, 
