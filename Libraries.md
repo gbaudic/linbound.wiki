@@ -1,9 +1,9 @@
 # Libraries
 
 As stated in the project description, it uses SDL for its 2D graphic system, in conjunction with SDL_image, SDL_ttf, SDL_mixer and SDL_gfx for other needs (the transition to SDL2 and friends is in progress). The original GunBound software also uses some 3D in the backgrounds while playing, but at the moment this functionality is not planned in LinBound - at least, not with real 3D.  
-The network abilities will be implemented with libcURL.
+The network abilities will be implemented with SDL-net.
 
-The GUI subsystem will use SDL-widgets.
+The GUI subsystem may use SDL-widgets or guisan.
 
 Physics (collision, gravity) will use Box2D, terrain damage will be implemented directly.
 
