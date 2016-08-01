@@ -25,6 +25,6 @@ Just like in the original game, mobiles will be split into three categories: Ani
 
 We can also imagine to reproduce the concept of natural enemies...
 
-* Teapot and Coffee cup hate Iceberg
+* Teapot and Coffee cup hate Iceberg and Rock
 * Goat and Cow eat Cabbage; Duck does not play well with Orange; Trash can pollutes water for Dolphin and Raspberry
-* Tree and Plane
+* Tree and Plane, Resistor and Orange
