@@ -19,12 +19,29 @@ A mobile can have five states, with each being a line in the image file:
 
 Just like in the original game, mobiles will be split into three categories: Animal, Vegetal or Mineral.
 
-* Animal mobiles: Unicorn, Duck, Dolphin, Goat, Cow, Sheep, Pig. 
-* Vegetal mobiles: Tree, Teapot, Rose, Cabbage, Raspberry, Coffee cup, Orange. 
-* Mineral mobiles: Rock, Resistor, Tank, Diamond, Trash can, Iceberg, Plane. 
+* Animal mobiles: 
+  - Unicorn (plane, sheep)
+  - Duck (orange, dolphin) 
+  - Dolphin (trash can, duck)
+  - Goat (Tree, cabbage)
+  - Cow (cabbage, tank)
+  - Sheep (rose, unicorn) 
+  - Pig. (raspberry, resistor)
+* Vegetal mobiles: 
+  - Tree (Plane, Goat)
+  - Teapot (Rock, Iceberg)
+  - Rose (sheep, diamond)
+  - Cabbage (Cow, goat)
+  - Raspberry (Pig, trash can)
+  - Coffee cup (Rock, Iceberg)
+  - Orange. (Duck, resistor)
+* Mineral mobiles: 
+  - Rock (coffee cup, teapot)
+  - Resistor (orange, pig)
+  - Tank (diamond, cow)
+  - Diamond (tank, rose)
+  - Trash can (dolphin, raspberry)
+  - Iceberg (coffee cup, teapot)
+  - Plane. (tree, unicorn)
 
 We can also imagine to reproduce the concept of natural enemies...
-
-* Teapot and Coffee cup hate Iceberg and Rock
-* Goat and Cow eat Cabbage; Duck does not play well with Orange; Trash can pollutes water for Dolphin and Raspberry
-* Tree and Plane, Resistor and Orange
