@@ -4,13 +4,12 @@
 
 As of today, no releases have been produced, so the code is on the repository. Simply clone the git repository. 
 
-The code is being developed with eclipse CDT under Linux, but is meant to be as cross-platform as possible. In order to compile it, you will have to use eclipse on a Linux environment and import the files as an existing project. The paths to media files (images or sounds) are **hard-coded** so you may experience errors at compile time unless you fix them. Errors at runtime are also likely if the software is not launched from the place it expects to be. 
-
-You will also find a configure script, which may work (or not) but is definitely not complete. I did not test this autotools-based system before committing, so do not be surprised if it gives you many errors or just crashes on you. Pull requests or issues on this are welcome, you can also point me to a more friendly build system (CMake?).  
+The code is being developed with eclipse CDT under Linux and with Linux as primary target, but is meant to be as cross-platform as possible. In order to compile it, simply use the autotools-based system provided. I did not commit the configure script, so you will first have to install the autotools and type `autoreconf` from the project folder to generate it. Then, execute the well-known sequence `./configure ; make` (make install is not complete at the moment, it does not copy the resources yet).  
+Alternatively, you can simply import the cloned repository as an existing project into eclipse, and compile it from there. Errors at runtime are likely if the software is not launched from the place it expects to be. 
 
 ## How to compile
 
-Please refer to the page [[Libraries|Libraries]] for a list of required dependencies. As usual, you will require the development packets (suffixed devel or dev depending on your distribution). The case of [guisan](https://github.com/kallisti5/guisan) is a little bit more special though, because it is not checked by configure. The eclipse project file assumes that the static library and the headers files have been installed (copied) at a place where g++ can find them without specifying extra options. 
+Please refer to the page [[Libraries|Libraries]] for a list of required dependencies. As usual, you will require the development packets (suffixed devel or dev depending on your distribution). The case of [guisan](https://github.com/kallisti5/guisan) is a little bit more special though. The eclipse project file assumes that the static library and the header files have been installed (copied) at a place where g++ can find them without specifying extra options. The configure script uses pkg-config to check for the library presence, so make sure that in addition to the static libary and the header files, the `guisan.pc` file can also be found by pkg-config. 
 
 ## How to translate
 
