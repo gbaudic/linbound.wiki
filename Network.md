@@ -12,13 +12,21 @@ As a result, the following ideas may change and have not been taken from anywher
 
 ## Packet description
 
-The elementary packet used in the game would have :
+The elementary packet used in the game would have: 
 
 * a sender
 * a recipient (which could be a username or CHANNEL, SERVER, TEAM, ROOM)
+* a message ID (to detect any losses)
+* a response ID to indicate that the current message is sent as a reply (ex: server asks for shoot coordinates)
 * an integer code to identify the type of the message (chat text message, user information, room information, shoot coordinates...)
 * a string which would have the main content.
 
 ## Identification codes
 
 TBD
+
+### Connecting/disconnecting from server
+
+### Chat messages
+
+### Game messages
