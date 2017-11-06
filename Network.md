@@ -38,7 +38,10 @@ Reply from server : `2`=OK; `3`=unsupported protocol, `4`=unknown login, `5`=wro
 
 ### Chat messages
 
-`45 scope message` : same format for all scopes
+`45 user message` : same format for all scopes  
+`46 message` : for all team members  
+`47 message` : for all players of this game  
+`48 message` : for whole server
 
 ### Game messages
 
@@ -51,5 +54,6 @@ Reply from server : `2`=OK; `3`=unsupported protocol, `4`=unknown login, `5`=wro
 `22 power angle` : wind change  
 `23 type x` : extra item falling down  
 `24 name x turns` : player falling down in `turns` turns  
-`25 user reward amount` : reward or penalty for user `user`  
+`25 user reward amount points` : reward for user `user`  
+`26 user penalty amount points` : penalty for user `user` (amount is positive, although it is in fact negative)  
 99   : results
