@@ -15,6 +15,10 @@ Server options: items on/off, bonus percentage.
 * Number, name
 * Password (if any)
 * Game type
+* Size (total number of players)
+* Type of sudden death, number of turns
+* Number of teams
 * Status
 * Map
 * Allowed items
+* List of current players in order of arrival (0 is always the admin)
