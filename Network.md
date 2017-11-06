@@ -23,37 +23,37 @@ The elementary packet used in the game would have:
 
 ## Identification codes
 
-TBD
+TBD , see `protocol.hpp`. 
 
 ### Connecting/disconnecting from server
 
-Connection request from client : `1 login password protocol version to use`
+Connection request from client : `10 login password protocol version to use`
 
-Reply from server : `2`=OK; `3`=unsupported protocol, `4`=unknown login, `5`=wrong password, `6`=server full, `7`=unsuitable level for this server  
-`8 `: player info (items, points, stats...)  
-`10` : ping  
-`11` : pong
+Reply from server : `0`=OK; `23`=unsupported protocol, `4`=unknown login, `3`=wrong password, `6`=server full, `7`=unsuitable level for this server  
+`220 `: player info (items, points, stats...)  
+`8` : ping  
+`9` : pong
 
 `255 login` : disconnection request. Server may disconnect you after 5 minutes of inactivity (no message sent, no ack of a message from the server). Reply is always `254 login`.
 
 ### Chat messages
 
-`45 user message` : same format for all scopes  
-`46 message` : for all team members  
-`47 message` : for all players of this game  
-`48 message` : for whole server
+`100 user message` : same format for all scopes  
+`101 message` : for all team members  
+`102 message` : for all players of this game  
+`103 message` : for whole server
 
 ### Game messages
 
-`15 name password` : room creation  
-`16` : your turn  
-`18 <type> <map> <A/B> <nb teams> <nb players> <turns> <sudden death>` : room settings  
-`19 +item1 -item2 ...` : item changes  
-`20 power angle` : shot  
-`21 user damage ...` : shot results for each player  
-`22 power angle` : wind change  
-`23 type x` : extra item falling down  
-`24 name x turns` : player falling down in `turns` turns  
-`25 user reward amount points` : reward for user `user`  
-`26 user penalty amount points` : penalty for user `user` (amount is positive, although it is in fact negative)  
-99   : results
+`50 name password` : room creation  
+`116` : your turn  
+`215 <type> <map> <A/B> <nb teams> <nb players> <turns> <sudden death>` : room settings  
+`134 +item1 -item2 ...` : item changes  
+`120 power angle` : shot  
+`125 user damage ...` : shot results for each player  
+`111 power angle` : wind change  
+`142 type x` : extra item falling down  
+`141 name x turns` : player falling down in `turns` turns  
+`116 user reward amount points` : reward for user `user`  
+`117 user penalty amount points` : penalty for user `user` (amount is positive, although it is in fact negative)  
+`150`   : results
